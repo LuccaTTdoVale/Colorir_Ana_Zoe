@@ -71,3 +71,9 @@ button,select{color:var(--ink);border:1px solid var(--line);border-radius:13px;b
  .tools #zoom{order:-2}.tools #pan{order:-1}
  .tools button{min-height:46px}.tools .tool-3d{width:26px;height:26px}
 }
+
+/* V14: expanded palettes without taking over the painting canvas */
+#color-tabs{display:grid;grid-template-columns:none;grid-template-rows:repeat(2,minmax(38px,auto));grid-auto-flow:column;grid-auto-columns:minmax(100px,1fr);overflow-x:auto;overflow-y:hidden;justify-content:start;gap:5px;padding:3px 3px 7px;touch-action:pan-x;overscroll-behavior-x:contain;scrollbar-width:thin}
+#color-tabs button{min-height:42px;white-space:normal;line-height:1.15;padding:5px 7px;font-size:12px;min-width:0}
+@media(min-width:760px) and (pointer:fine){.desktop-palette #color-tabs{grid-auto-columns:96px;grid-template-rows:repeat(2,auto);margin-bottom:8px}.desktop-palette #color-tabs button{min-height:34px;font-size:11px}.dock .quick-scroll{grid-template-columns:none;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:calc((100% - 20px)/5);overflow-x:auto;overflow-y:hidden;justify-content:start;align-content:center;gap:5px;scrollbar-width:thin}.dock .quick-sw{width:min(100%,32px);height:auto;aspect-ratio:1;min-width:0;min-height:0}}
+@media(orientation:landscape) and (max-height:600px) and (pointer:coarse){#quick-colors{display:grid;grid-template-columns:none;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:36px;overflow-x:auto;overflow-y:hidden;justify-content:start;touch-action:pan-x}.quick-sw{width:34px;height:34px;min-width:34px;min-height:34px}}
