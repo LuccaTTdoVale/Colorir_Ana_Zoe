@@ -1,110 +1,89 @@
 "use strict";
 const DRAWINGS = [
-  {
-    "id": 1,
-    "title": "Jardim encantado",
-    "collection": "magic",
-    "image": "./desenho-1.webp?v=9",
-    "mask": "./mascara-1.png?v=9"
-  },
-  {
-    "id": 2,
-    "title": "Fadas do jardim mágico",
-    "collection": "magic",
-    "image": "./desenho-2.webp?v=9",
-    "mask": "./mascara-2.png?v=9"
-  },
-  {
-    "id": 3,
-    "title": "Sereias e o tesouro submarino",
-    "collection": "magic",
-    "image": "./desenho-3.webp?v=9",
-    "mask": "./mascara-3.png?v=9"
-  },
-  {
-    "id": 4,
-    "title": "Princesas do reino encantado",
-    "collection": "magic",
-    "image": "./desenho-4.webp?v=9",
-    "mask": "./mascara-4.png?v=9"
-  },
-  {
-    "id": 5,
-    "title": "Anjinhas nas nuvens",
-    "collection": "magic",
-    "image": "./desenho-5.webp?v=9",
-    "mask": "./mascara-5.png?v=9"
-  },
-  {
-    "id": 6,
-    "title": "Passeio a cavalo",
-    "collection": "magic",
-    "image": "./desenho-6.webp?v=9",
-    "mask": "./mascara-6.png?v=9"
-  },
-  {
-    "id": 7,
-    "title": "Presentes de Natal",
-    "collection": "christmas",
-    "image": "./desenho-7.webp?v=12",
-    "mask": "./mascara-7.png?v=12"
-  },
-  {
-    "id": 8,
-    "title": "Decorando a árvore",
-    "collection": "christmas",
-    "image": "./desenho-8.webp?v=12",
-    "mask": "./mascara-8.png?v=12"
-  },
-  {
-    "id": 9,
-    "title": "História de Natal",
-    "collection": "christmas",
-    "image": "./desenho-9.webp?v=12",
-    "mask": "./mascara-9.png?v=12"
-  },
-  {
-    "id": 10,
-    "title": "Dupla de super-heroínas",
-    "collection": "heroes",
-    "image": "./desenho-10.webp?v=12",
-    "mask": "./mascara-10.png?v=12"
-  },
-  {
-    "id": 11,
-    "title": "Voando sobre a cidade",
-    "collection": "heroes",
-    "image": "./desenho-11.webp?v=12",
-    "mask": "./mascara-11.png?v=12"
-  },
-  {
-    "id": 12,
-    "title": "Missão sob a lua",
-    "collection": "heroes",
-    "image": "./desenho-12.webp?v=12",
-    "mask": "./mascara-12.png?v=12"
-  },
-  {
-    "id": 13,
-    "title": "Natal com o Grinch",
-    "collection": "christmas",
-    "image": "./desenho-13.webp?v=13",
-    "mask": "./mascara-13.png?v=13"
-  },
-  {
-    "id": 14,
-    "title": "Boneco de neve",
-    "collection": "christmas",
-    "image": "./desenho-14.webp?v=13",
-    "mask": "./mascara-14.png?v=13"
-  },
-  {
-    "id": 15,
-    "title": "Rena no Natal nevado",
-    "collection": "christmas",
-    "image": "./desenho-15.webp?v=13",
-    "mask": "./mascara-15.png?v=13"
-  }
+    {
+        "id": 1,
+        "title": "Jardim encantado",
+        "collection": "magic",
+        "image": "./desenho-1.webp?v=9",
+        "mask": "./mascara-1.png?v=9"
+    },
+    {
+        "id": 2,
+        "title": "Fadas do jardim mágico",
+        "collection": "magic",
+        "image": "./desenho-2.webp?v=9",
+        "mask": "./mascara-2.png?v=9"
+    },
+    {
+        "id": 3,
+        "title": "Sereias e o tesouro submarino",
+        "collection": "magic",
+        "image": "./desenho-3.webp?v=9",
+        "mask": "./mascara-3.png?v=9"
+    },
+    {
+        "id": 4,
+        "title": "Princesas do reino encantado",
+        "collection": "magic",
+        "image": "./desenho-4.webp?v=9",
+        "mask": "./mascara-4.png?v=9"
+    },
+    {
+        "id": 5,
+        "title": "Anjinhas nas nuvens",
+        "collection": "magic",
+        "image": "./desenho-5.webp?v=9",
+        "mask": "./mascara-5.png?v=9"
+    },
+    {
+        "id": 6,
+        "title": "Passeio a cavalo",
+        "collection": "magic",
+        "image": "./desenho-6.webp?v=9",
+        "mask": "./mascara-6.png?v=9"
+    },
+    {
+        "id": 7,
+        "title": "Presentes de Natal",
+        "collection": "christmas",
+        "image": "./desenho-7.webp?v=12",
+        "mask": "./mascara-7.png?v=12"
+    },
+    {
+        "id": 8,
+        "title": "Decorando a árvore",
+        "collection": "christmas",
+        "image": "./desenho-8.webp?v=12",
+        "mask": "./mascara-8.png?v=12"
+    },
+    {
+        "id": 9,
+        "title": "História de Natal",
+        "collection": "christmas",
+        "image": "./desenho-9.webp?v=12",
+        "mask": "./mascara-9.png?v=12"
+    },
+    {
+        "id": 10,
+        "title": "Dupla de super-heroínas",
+        "collection": "heroes",
+        "image": "./desenho-10.webp?v=12",
+        "mask": "./mascara-10.png?v=12"
+    },
+    {
+        "id": 11,
+        "title": "Voando sobre a cidade",
+        "collection": "heroes",
+        "image": "./desenho-11.webp?v=12",
+        "mask": "./mascara-11.png?v=12"
+    },
+    {
+        "id": 12,
+        "title": "Missão sob a lua",
+        "collection": "heroes",
+        "image": "./desenho-12.webp?v=12",
+        "mask": "./mascara-12.png?v=12"
+    }
 ];
 function renderGallery(root, selectDrawing, filter) {
     root.replaceChildren();
