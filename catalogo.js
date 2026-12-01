@@ -46,43 +46,43 @@ const DRAWINGS = [
         "id": 7,
         "title": "Presentes de Natal",
         "collection": "christmas",
-        "image": "./desenho-7.webp?v=11",
-        "mask": "./mascara-7.png?v=11"
+        "image": "./desenho-7.webp?v=12",
+        "mask": "./mascara-7.png?v=12"
     },
     {
         "id": 8,
         "title": "Decorando a árvore",
         "collection": "christmas",
-        "image": "./desenho-8.webp?v=11",
-        "mask": "./mascara-8.png?v=11"
+        "image": "./desenho-8.webp?v=12",
+        "mask": "./mascara-8.png?v=12"
     },
     {
         "id": 9,
         "title": "História de Natal",
         "collection": "christmas",
-        "image": "./desenho-9.webp?v=11",
-        "mask": "./mascara-9.png?v=11"
+        "image": "./desenho-9.webp?v=12",
+        "mask": "./mascara-9.png?v=12"
     },
     {
         "id": 10,
         "title": "Dupla de super-heroínas",
         "collection": "heroes",
-        "image": "./desenho-10.webp?v=11",
-        "mask": "./mascara-10.png?v=11"
+        "image": "./desenho-10.webp?v=12",
+        "mask": "./mascara-10.png?v=12"
     },
     {
         "id": 11,
         "title": "Voando sobre a cidade",
         "collection": "heroes",
-        "image": "./desenho-11.webp?v=11",
-        "mask": "./mascara-11.png?v=11"
+        "image": "./desenho-11.webp?v=12",
+        "mask": "./mascara-11.png?v=12"
     },
     {
         "id": 12,
         "title": "Missão sob a lua",
         "collection": "heroes",
-        "image": "./desenho-12.webp?v=11",
-        "mask": "./mascara-12.png?v=11"
+        "image": "./desenho-12.webp?v=12",
+        "mask": "./mascara-12.png?v=12"
     }
 ];
 function renderGallery(root, selectDrawing, filter) {
