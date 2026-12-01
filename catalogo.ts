@@ -84,6 +84,27 @@ const DRAWINGS: readonly Drawing[] = [
     "collection": "heroes",
     "image": "./desenho-12.webp?v=12",
     "mask": "./mascara-12.png?v=12"
+  },
+  {
+    "id": 13,
+    "title": "Natal com o Grinch",
+    "collection": "christmas",
+    "image": "./desenho-13.webp?v=13",
+    "mask": "./mascara-13.png?v=13"
+  },
+  {
+    "id": 14,
+    "title": "Boneco de neve",
+    "collection": "christmas",
+    "image": "./desenho-14.webp?v=13",
+    "mask": "./mascara-14.png?v=13"
+  },
+  {
+    "id": 15,
+    "title": "Rena no Natal nevado",
+    "collection": "christmas",
+    "image": "./desenho-15.webp?v=13",
+    "mask": "./mascara-15.png?v=13"
   }
 ];
 function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void, filter: Collection | 'all'): void {
