@@ -45,87 +45,87 @@ const DRAWINGS: readonly Drawing[] = [
   },
   {
     "id": 16,
-    "title": "Aventura encantada das irmãs",
+    "title": "Piquenique com amigos",
     "collection": "magic",
     "image": "./desenho-16.webp?v=15",
-    "mask": "./mascara-16.png?v=15"
+    "mask": "./mascara-16.png?v=16"
   },
   {
     "id": 17,
-    "title": "Dupla mágica nas nuvens",
+    "title": "Aventura na praia",
     "collection": "magic",
     "image": "./desenho-17.webp?v=15",
-    "mask": "./mascara-17.png?v=15"
+    "mask": "./mascara-17.png?v=16"
   },
   {
     "id": 18,
-    "title": "Exploração fantástica",
+    "title": "Reino de gelo",
     "collection": "magic",
     "image": "./desenho-18.webp?v=15",
-    "mask": "./mascara-18.png?v=15"
+    "mask": "./mascara-18.png?v=16"
   },
   {
     "id": 7,
     "title": "Presentes de Natal",
     "collection": "christmas",
     "image": "./desenho-7.webp?v=12",
-    "mask": "./mascara-7.png?v=12"
+    "mask": "./mascara-7.png?v=16"
   },
   {
     "id": 8,
     "title": "Decorando a árvore",
     "collection": "christmas",
     "image": "./desenho-8.webp?v=12",
-    "mask": "./mascara-8.png?v=12"
+    "mask": "./mascara-8.png?v=16"
   },
   {
     "id": 9,
     "title": "História de Natal",
     "collection": "christmas",
     "image": "./desenho-9.webp?v=12",
-    "mask": "./mascara-9.png?v=12"
+    "mask": "./mascara-9.png?v=16"
   },
   {
     "id": 13,
     "title": "Natal com o Grinch",
     "collection": "christmas",
     "image": "./desenho-13.webp?v=13",
-    "mask": "./mascara-13.png?v=13"
+    "mask": "./mascara-13.png?v=16"
   },
   {
     "id": 14,
     "title": "Boneco de neve",
     "collection": "christmas",
     "image": "./desenho-14.webp?v=13",
-    "mask": "./mascara-14.png?v=13"
+    "mask": "./mascara-14.png?v=16"
   },
   {
     "id": 15,
     "title": "Rena no Natal nevado",
     "collection": "christmas",
     "image": "./desenho-15.webp?v=13",
-    "mask": "./mascara-15.png?v=13"
+    "mask": "./mascara-15.png?v=16"
   },
   {
     "id": 10,
     "title": "Dupla de super-heroínas",
     "collection": "heroes",
     "image": "./desenho-10.webp?v=12",
-    "mask": "./mascara-10.png?v=12"
+    "mask": "./mascara-10.png?v=16"
   },
   {
     "id": 11,
     "title": "Voando sobre a cidade",
     "collection": "heroes",
     "image": "./desenho-11.webp?v=12",
-    "mask": "./mascara-11.png?v=12"
+    "mask": "./mascara-11.png?v=16"
   },
   {
     "id": 12,
     "title": "Missão sob a lua",
     "collection": "heroes",
     "image": "./desenho-12.webp?v=12",
-    "mask": "./mascara-12.png?v=12"
+    "mask": "./mascara-12.png?v=16"
   }
 ];
 function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void, filter: Collection | 'all'): void {
