@@ -52,3 +52,22 @@ button,select{color:var(--ink);border:1px solid var(--line);border-radius:13px;b
 
 /* 3D tool artwork */
 .tools .tool-3d,.extra-grid .tool-3d{width:38px;height:38px;object-fit:contain;border-radius:10px;mix-blend-mode:multiply;pointer-events:none;flex:none}.tools button{background:linear-gradient(160deg,#fff,#f4edff);border-radius:14px;box-shadow:0 2px 5px #57338a16}.tools button.active{background:#e7d6ff;border-color:#9563d8;box-shadow:inset 0 0 0 1px #9563d8,0 2px 6px #7442bb25}.tools button{min-height:62px;gap:2px}.extra-grid .tool-3d{width:32px;height:32px}@media(max-width:700px) and (orientation:portrait){.tools .tool-3d{width:34px;height:34px}.tools button{min-height:56px;padding:3px 1px}}@media(orientation:landscape) and (max-height:600px){.tools .tool-3d{width:28px;height:28px}.tools button{min-height:48px}}
+
+/* V11: use native single taps on tools; prevent decorative images intercepting touches. */
+.gallery-filters{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery-filters button{padding:3px 2px}.gallery-filters button[data-collection=heroes]{color:#6639af}button,select{touch-action:manipulation}button img,button svg,button span{pointer-events:none}#stage,#stage canvas{touch-action:none}#quick-colors{touch-action:pan-x}@media(pointer:coarse){button:active{transform:none}.tools button{min-height:56px}.quick-sw,.sw{touch-action:manipulation}#quick-colors{overscroll-behavior-x:contain}}
+
+/* V11.1: one-finger move is a primary tool on every screen. */
+.tools #pan{display:flex;color:#633cb2}
+#move-more{display:none!important}
+@media (pointer:coarse),(max-width:700px){
+ .tools{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ .tools button{min-height:49px;white-space:normal;line-height:1.05}
+ .tools button:last-child{grid-column:span 2}
+ .tools .tool-3d{width:30px;height:30px}
+}
+@media (orientation:landscape) and (max-height:600px){
+ .tools{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tools button:last-child{grid-column:span 2}
+ .tools #zoom{order:-2}.tools #pan{order:-1}
+ .tools button{min-height:46px}.tools .tool-3d{width:26px;height:26px}
+}
