@@ -44,6 +44,27 @@ const DRAWINGS: readonly Drawing[] = [
     "mask": "./mascara-6.png?v=9"
   },
   {
+    "id": 16,
+    "title": "Aventura encantada das irmãs",
+    "collection": "magic",
+    "image": "./desenho-16.webp?v=15",
+    "mask": "./mascara-16.png?v=15"
+  },
+  {
+    "id": 17,
+    "title": "Dupla mágica nas nuvens",
+    "collection": "magic",
+    "image": "./desenho-17.webp?v=15",
+    "mask": "./mascara-17.png?v=15"
+  },
+  {
+    "id": 18,
+    "title": "Exploração fantástica",
+    "collection": "magic",
+    "image": "./desenho-18.webp?v=15",
+    "mask": "./mascara-18.png?v=15"
+  },
+  {
     "id": 7,
     "title": "Presentes de Natal",
     "collection": "christmas",
@@ -65,27 +86,6 @@ const DRAWINGS: readonly Drawing[] = [
     "mask": "./mascara-9.png?v=12"
   },
   {
-    "id": 10,
-    "title": "Dupla de super-heroínas",
-    "collection": "heroes",
-    "image": "./desenho-10.webp?v=12",
-    "mask": "./mascara-10.png?v=12"
-  },
-  {
-    "id": 11,
-    "title": "Voando sobre a cidade",
-    "collection": "heroes",
-    "image": "./desenho-11.webp?v=12",
-    "mask": "./mascara-11.png?v=12"
-  },
-  {
-    "id": 12,
-    "title": "Missão sob a lua",
-    "collection": "heroes",
-    "image": "./desenho-12.webp?v=12",
-    "mask": "./mascara-12.png?v=12"
-  },
-  {
     "id": 13,
     "title": "Natal com o Grinch",
     "collection": "christmas",
@@ -105,6 +105,27 @@ const DRAWINGS: readonly Drawing[] = [
     "collection": "christmas",
     "image": "./desenho-15.webp?v=13",
     "mask": "./mascara-15.png?v=13"
+  },
+  {
+    "id": 10,
+    "title": "Dupla de super-heroínas",
+    "collection": "heroes",
+    "image": "./desenho-10.webp?v=12",
+    "mask": "./mascara-10.png?v=12"
+  },
+  {
+    "id": 11,
+    "title": "Voando sobre a cidade",
+    "collection": "heroes",
+    "image": "./desenho-11.webp?v=12",
+    "mask": "./mascara-11.png?v=12"
+  },
+  {
+    "id": 12,
+    "title": "Missão sob a lua",
+    "collection": "heroes",
+    "image": "./desenho-12.webp?v=12",
+    "mask": "./mascara-12.png?v=12"
   }
 ];
 function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void, filter: Collection | 'all'): void {
@@ -112,12 +133,15 @@ function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void
   for (const collection of ['magic', 'christmas', 'heroes'] as const) {
     if (filter !== 'all' && filter !== collection) continue;
     const title = document.createElement('h3');
-    title.className = 'gallery-section'; title.textContent = collection === 'magic' ? 'Mundo encantado' : collection === 'christmas' ? 'Especial de Natal' : 'Super-heroínas'; root.append(title);
+    title.className = 'gallery-section';
+    title.textContent = collection === 'magic' ? 'Mundo encantado' : collection === 'christmas' ? 'Especial de Natal' : 'Super-heroínas';
+    root.append(title);
     for (const drawing of DRAWINGS.filter(d => d.collection === collection)) {
       const button = document.createElement('button'); button.type = 'button'; button.className = 'gallery-card';
       const img = new Image(); img.src = drawing.image; img.loading = 'lazy'; img.decoding = 'async'; img.alt = drawing.title; img.className = 'gallery-thumb';
       const name = document.createElement('span'); name.textContent = drawing.title;
-      button.append(img, name); button.onclick = () => selectDrawing(drawing.id - 1); root.append(button);
+      button.append(img, name); button.onclick = () => selectDrawing(DRAWINGS.findIndex(d => d.id === drawing.id));
+      root.append(button);
     }
   }
 }
