@@ -126,6 +126,139 @@ const DRAWINGS: readonly Drawing[] = [
     "collection": "heroes",
     "image": "./desenho-12.webp?v=12",
     "mask": "./mascara-12.png?v=16"
+  },
+  {
+    "id": 19,
+    "title": "Piquenique com o gatinho",
+    "collection": "magic",
+    "image": "./desenho-19.webp?v=17",
+    "mask": "./mascara-19.png?v=17"
+  },
+  {
+    "id": 20,
+    "title": "Passeio na cidade dos doces",
+    "collection": "magic",
+    "image": "./desenho-20.webp?v=17",
+    "mask": "./mascara-20.png?v=17"
+  },
+  {
+    "id": 21,
+    "title": "O amiguinho elétrico",
+    "collection": "magic",
+    "image": "./desenho-21.webp?v=17",
+    "mask": "./mascara-21.png?v=17"
+  },
+  {
+    "id": 22,
+    "title": "Castelo de areia com o alienzinho",
+    "collection": "magic",
+    "image": "./desenho-22.webp?v=17",
+    "mask": "./mascara-22.png?v=17"
+  },
+  {
+    "id": 23,
+    "title": "Brincando na vila nevada",
+    "collection": "christmas",
+    "image": "./desenho-23.webp?v=17",
+    "mask": "./mascara-23.png?v=17"
+  },
+  {
+    "id": 24,
+    "title": "Biblioteca e o gato robô",
+    "collection": "magic",
+    "image": "./desenho-24.webp?v=17",
+    "mask": "./mascara-24.png?v=17"
+  },
+  {
+    "id": 25,
+    "title": "Visita à princesa da carruagem",
+    "collection": "magic",
+    "image": "./desenho-25.webp?v=17",
+    "mask": "./mascara-25.png?v=17"
+  },
+  {
+    "id": 26,
+    "title": "Heroínas e seus mascotes",
+    "collection": "heroes",
+    "image": "./desenho-26.webp?v=17",
+    "mask": "./mascara-26.png?v=17"
+  },
+  {
+    "id": 27,
+    "title": "Aventura no quarto de brinquedos",
+    "collection": "magic",
+    "image": "./desenho-27.webp?v=17",
+    "mask": "./mascara-27.png?v=17"
+  },
+  {
+    "id": 28,
+    "title": "Desfile do pônei mágico",
+    "collection": "magic",
+    "image": "./desenho-28.webp?v=17",
+    "mask": "./mascara-28.png?v=17"
+  },
+  {
+    "id": 29,
+    "title": "Encontro com a Minnie",
+    "collection": "magic",
+    "image": "./desenho-29.webp?v=18",
+    "mask": "./mascara-29.png?v=18"
+  },
+  {
+    "id": 30,
+    "title": "Sereias e o peixinho",
+    "collection": "magic",
+    "image": "./desenho-30.webp?v=18",
+    "mask": "./mascara-30.png?v=18"
+  },
+  {
+    "id": 31,
+    "title": "Piquenique com Stitch",
+    "collection": "magic",
+    "image": "./desenho-31.webp?v=18",
+    "mask": "./mascara-31.png?v=18"
+  },
+  {
+    "id": 32,
+    "title": "Diversão no escorregador",
+    "collection": "magic",
+    "image": "./desenho-32.webp?v=18",
+    "mask": "./mascara-32.png?v=18"
+  },
+  {
+    "id": 33,
+    "title": "Escola de magia",
+    "collection": "magic",
+    "image": "./desenho-33.webp?v=18",
+    "mask": "./mascara-33.png?v=18"
+  },
+  {
+    "id": 34,
+    "title": "Passeio de skate com Sonic",
+    "collection": "magic",
+    "image": "./desenho-34.webp?v=18",
+    "mask": "./mascara-34.png?v=18"
+  },
+  {
+    "id": 35,
+    "title": "Aventura espacial com Buzz",
+    "collection": "magic",
+    "image": "./desenho-35.webp?v=18",
+    "mask": "./mascara-35.png?v=18"
+  },
+  {
+    "id": 36,
+    "title": "Cozinhando com Mickey",
+    "collection": "magic",
+    "image": "./desenho-36.webp?v=18",
+    "mask": "./mascara-36.png?v=18"
+  },
+  {
+    "id": 37,
+    "title": "Dia no parque de diversões",
+    "collection": "magic",
+    "image": "./desenho-37.webp?v=18",
+    "mask": "./mascara-37.png?v=18"
   }
 ];
 function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void, filter: Collection | 'all'): void {
