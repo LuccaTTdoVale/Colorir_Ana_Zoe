@@ -115,5 +115,8 @@ body{background:linear-gradient(155deg,#d6e8ff 0%,#ede0ff 44%,#ffe8f3 100%)}
 #color-tabs.compact-tabs .family-tabs button.active{color:#fff;background:#8542ce;border-color:#8542ce}
 #color-tabs.compact-tabs .family-subtabs{padding:6px;background:#f5effd;border-radius:12px}
 #color-tabs.compact-tabs .family-subtabs button.active{background:#e6d3ff;border-color:#b58ae9;color:#49227c}
-@media(pointer:fine){#c[data-cursor=fill]{cursor:url('./cursor-balde.png') 4 37,crosshair}#c[data-cursor=brush]{cursor:url('./cursor-pincel.png') 5 40,crosshair}#c[data-cursor=erase]{cursor:url('./cursor-borracha.png') 5 39,crosshair}#c[data-cursor=magic]{cursor:url('./cursor-magico.png') 5 40,crosshair}#c[data-cursor=move],#stage.pan{cursor:url('./cursor-mover.png') 23 20,grab}#c[data-cursor=move]:active,#stage.pan:active{cursor:url('./cursor-segurar.png') 23 20,grabbing}#zoom,#rail-minus{cursor:url('./cursor-zoom.png') 18 18,zoom-in}}
+
 .paint-sparkles{position:fixed;z-index:10000;pointer-events:none;width:0;height:0}.paint-sparkles span{position:absolute;color:#ffe76d;font-size:17px;text-shadow:0 0 3px #7b45c9,0 0 5px white;animation:paintTwinkle .5s ease-out both}@keyframes paintTwinkle{0%{transform:translate(-50%,-50%) scale(.45);opacity:1}100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);opacity:0}}
+
+/* V23: cursor nativo, sem imagens personalizadas. */
+#c,#stage,#stage.pan,#stage.pan #c{cursor:default!important}

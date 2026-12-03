@@ -194,71 +194,71 @@ const DRAWINGS: readonly Drawing[] = [
     "id": 28,
     "title": "Desfile do pônei mágico",
     "collection": "magic",
-    "image": "./desenho-28.webp?v=17",
-    "mask": "./mascara-28.png?v=17"
+    "image": "./desenho-28.webp?v=23",
+    "mask": "./mascara-28.png?v=23"
   },
   {
     "id": 29,
     "title": "Encontro com a Minnie",
     "collection": "magic",
-    "image": "./desenho-29.webp?v=18",
-    "mask": "./mascara-29.png?v=18"
+    "image": "./desenho-29.webp?v=23",
+    "mask": "./mascara-29.png?v=23"
   },
   {
     "id": 30,
     "title": "Sereias e o peixinho",
     "collection": "magic",
-    "image": "./desenho-30.webp?v=18",
-    "mask": "./mascara-30.png?v=18"
+    "image": "./desenho-30.webp?v=23",
+    "mask": "./mascara-30.png?v=23"
   },
   {
     "id": 31,
     "title": "Piquenique com Stitch",
     "collection": "magic",
-    "image": "./desenho-31.webp?v=18",
-    "mask": "./mascara-31.png?v=18"
+    "image": "./desenho-31.webp?v=23",
+    "mask": "./mascara-31.png?v=23"
   },
   {
     "id": 32,
     "title": "Diversão no escorregador",
     "collection": "magic",
-    "image": "./desenho-32.webp?v=18",
-    "mask": "./mascara-32.png?v=18"
+    "image": "./desenho-32.webp?v=23",
+    "mask": "./mascara-32.png?v=23"
   },
   {
     "id": 33,
     "title": "Escola de magia",
     "collection": "magic",
-    "image": "./desenho-33.webp?v=18",
-    "mask": "./mascara-33.png?v=18"
+    "image": "./desenho-33.webp?v=23",
+    "mask": "./mascara-33.png?v=23"
   },
   {
     "id": 34,
     "title": "Passeio de skate com Sonic",
     "collection": "magic",
-    "image": "./desenho-34.webp?v=18",
-    "mask": "./mascara-34.png?v=18"
+    "image": "./desenho-34.webp?v=23",
+    "mask": "./mascara-34.png?v=23"
   },
   {
     "id": 35,
     "title": "Aventura espacial com Buzz",
     "collection": "magic",
-    "image": "./desenho-35.webp?v=18",
-    "mask": "./mascara-35.png?v=18"
+    "image": "./desenho-35.webp?v=23",
+    "mask": "./mascara-35.png?v=23"
   },
   {
     "id": 36,
     "title": "Cozinhando com Mickey",
     "collection": "magic",
-    "image": "./desenho-36.webp?v=18",
-    "mask": "./mascara-36.png?v=18"
+    "image": "./desenho-36.webp?v=23",
+    "mask": "./mascara-36.png?v=23"
   },
   {
     "id": 37,
     "title": "Dia no parque de diversões",
     "collection": "magic",
-    "image": "./desenho-37.webp?v=18",
-    "mask": "./mascara-37.png?v=18"
+    "image": "./desenho-37.webp?v=23",
+    "mask": "./mascara-37.png?v=23"
   }
 ];
 function renderGallery(root: HTMLElement, selectDrawing: (index: number) => void, filter: Collection | 'all'): void {
